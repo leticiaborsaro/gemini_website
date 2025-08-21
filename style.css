@@ -1,0 +1,126 @@
+/* Configurações Globais e Variáveis de Cor */
+body {
+    background-color: #000000; /* Preto (cor predominante) */
+    color: #FFFFFF; /* Branco */
+    font-family: 'Comic Sans', monospace;
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+:root {
+    --primary-color: #FFC170; /* Dourado/Amarelo */
+    --background-color: #000000; /* Preto */
+    --text-color: #FFFFFF; /* Branco */
+}
+
+/* Estrutura Principal */
+main {
+    flex: 1;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    width: 90%;
+}
+
+/* Header */
+header {
+    background-color: var(--background-color);
+    text-align: center;
+    padding: 60px 20px 40px 20px;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+header h1 {
+    font-family: 'Inconsolata', monospace;
+    font-weight: 700;
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+header .subtitle {
+    font-family: 'Cutive Mono', monospace;
+    font-size: 1.1em;
+    color: var(--text-color);
+    margin-top: 10px;
+}
+
+/* Conteúdo das Seções */
+.content {
+    background-color: transparent;
+    padding: 30px 0;
+    border-bottom: 1px solid rgba(255, 193, 112, 0.2);
+}
+
+.content:last-child {
+    border-bottom: none;
+}
+
+.content h2 {
+    font-family: 'Inconsolata', monospace;
+    font-weight: 700;
+    font-size: 1.8em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    border-left: 4px solid var(--primary-color);
+    padding-left: 15px;
+}
+
+.content h3 {
+    font-family: 'Inconsolata', monospace;
+    font-size: 1.4em;
+    color: var(--text-color);
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.content p {
+    font-size: 1.1em;
+    text-align: justify;
+    margin-bottom: 15px;
+    color: var(--text-color);
+    
+}
+
+/* Seção 'Quem Somos' */
+#about-us {
+    background-color: #1a1a1a; /* Um preto um pouco mais claro para diferenciar */
+    margin-top: 40px;
+    padding: 40px;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--background-color);
+    color: var(--primary-color);
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid var(--primary-color);
+    margin-top: auto;
+    font-size: 0.9em;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+
+    .content h2 {
+        font-size: 1.5em;
+    }
+
+    .content h3 {
+        font-size: 1.2em;
+    }
+
+    .content p {
+        font-size: 1em;
+    }
+}
